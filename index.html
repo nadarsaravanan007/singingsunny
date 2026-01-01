@@ -1,0 +1,1474 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#0b0a1a" />
+
+  <title>Singing Sunny presents | Karaoke Musical Nights | 24 Jan 2026</title>
+  <meta name="description" content="Singing Sunny presents Karaoke Musical Nights — 24 Jan 2026, 3:30 PM onwards, NC RHYTHMM, Mulund West. Solo & Duet. Cash prizes, trophies, and lots of fun." />
+
+  <!-- WhatsApp / Social preview (works properly once hosted) -->
+  <meta property="og:title" content="Singing Sunny presents | Karaoke Musical Nights" />
+  <meta property="og:description" content="24 Jan 2026 • 3:30 PM onwards • NC RHYTHMM, Mulund West • Solo & Duet • Prizes + Trophies" />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="poster.jpg" />
+
+  <!-- Optional fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&family=Yatra+One&display=swap" rel="stylesheet" />
+
+  <style>
+    :root{
+      --bg0:#070616;
+      --bg1:#0b0a1a;
+      --card: rgba(255,255,255,.06);
+      --stroke: rgba(255,255,255,.14);
+      --text: rgba(255,255,255,.92);
+      --muted: rgba(255,255,255,.70);
+      --gold1:#ffd56a;
+      --gold2:#ffb84d;
+      --pink:#ff4fd8;
+      --purple:#7a4bff;
+      --aqua:#34f6ff;
+      --shadow: 0 18px 70px rgba(0,0,0,.55);
+      --radius: 22px;
+      --radius2: 28px;
+
+      --videoH: 320px;
+      --posterH: 420px; /* portrait poster needs more height */
+    }
+
+    *{ box-sizing:border-box; }
+    html,body{ height:100%; }
+    body{
+      margin:0;
+      color:var(--text);
+      background:
+        radial-gradient(1200px 800px at 15% 15%, rgba(122,75,255,.22), transparent 60%),
+        radial-gradient(1100px 700px at 85% 20%, rgba(255,79,216,.18), transparent 55%),
+        radial-gradient(900px 700px at 60% 85%, rgba(52,246,255,.12), transparent 55%),
+        linear-gradient(180deg, var(--bg0), var(--bg1));
+      font-family: Poppins, system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+      overflow-x:hidden;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+
+    /* Subtle glitter */
+    .glitter{
+      pointer-events:none;
+      position:fixed;
+      inset:-40px;
+      background-image:
+        radial-gradient(circle at 20% 30%, rgba(255,255,255,.10) 0 1px, transparent 2px),
+        radial-gradient(circle at 80% 40%, rgba(255,213,106,.10) 0 1px, transparent 2px),
+        radial-gradient(circle at 30% 80%, rgba(255,79,216,.09) 0 1px, transparent 2px),
+        radial-gradient(circle at 70% 75%, rgba(52,246,255,.08) 0 1px, transparent 2px);
+      background-size: 280px 280px, 340px 340px, 300px 300px, 360px 360px;
+      opacity:.55;
+      filter: blur(.2px);
+      animation: drift 18s linear infinite;
+    }
+    @keyframes drift{ from{ transform: translate3d(0,0,0);} to{ transform: translate3d(80px, -60px,0);} }
+
+    header{
+      position:sticky;
+      top:0;
+      z-index:50;
+      backdrop-filter: blur(14px);
+      background: rgba(7,6,22,.58);
+      border-bottom:1px solid rgba(255,255,255,.08);
+    }
+    .nav{
+      max-width: 1100px;
+      margin:0 auto;
+      padding:12px 16px;
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      gap:10px;
+    }
+    .brand{ display:flex; align-items:center; gap:10px; }
+    .logo-dot{
+      width:36px; height:36px; border-radius:12px;
+      background:
+        radial-gradient(circle at 30% 30%, rgba(255,255,255,.35), transparent 45%),
+        linear-gradient(135deg, rgba(255,79,216,.95), rgba(122,75,255,.95));
+      box-shadow: 0 12px 40px rgba(122,75,255,.30);
+      border:1px solid rgba(255,255,255,.16);
+    }
+    .brand b{
+      font-family: "Yatra One", Poppins, system-ui;
+      letter-spacing:.4px;
+      font-size: 18px;
+      line-height:1.1;
+    }
+    .brand small{ display:block; font-size:12px; color:var(--muted); margin-top:2px; }
+
+    .nav a{ color: var(--muted); text-decoration:none; font-size: 13px; }
+    .navlinks{ display:flex; align-items:center; gap:14px; flex-wrap:wrap; justify-content:flex-end; }
+    .navlinks a:hover{ color: rgba(255,255,255,.92); }
+
+    .nav-toggle{
+      display:none;
+      align-items:center;
+      justify-content:center;
+      width:44px;
+      height:44px;
+      border-radius: 14px;
+      border: 1px solid rgba(255,255,255,.16);
+      background: rgba(255,255,255,.06);
+      color: rgba(255,255,255,.92);
+      font-size: 18px;
+      box-shadow: 0 12px 44px rgba(0,0,0,.26);
+      cursor:pointer;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    .btn{
+      display:inline-flex;
+      align-items:center;
+      justify-content:center;
+      gap:10px;
+      padding:12px 16px;
+      border-radius: 999px;
+      border: 1px solid rgba(255,255,255,.16);
+      background: rgba(255,255,255,.06);
+      color: rgba(255,255,255,.92);
+      text-decoration:none;
+      font-weight:600;
+      font-size:14px;
+      box-shadow: 0 18px 60px rgba(0,0,0,.32);
+      transition: transform .15s ease, background .15s ease, border-color .15s ease;
+      cursor:pointer;
+      -webkit-tap-highlight-color: transparent;
+    }
+    .btn:hover{ transform: translateY(-1px); background: rgba(255,255,255,.09); border-color: rgba(255,255,255,.22); }
+
+    .btn-primary{
+      border: none;
+      background:
+        radial-gradient(circle at 30% 30%, rgba(255,255,255,.25), transparent 45%),
+        linear-gradient(135deg, var(--pink), var(--purple));
+    }
+    .btn-gold{
+      border: none;
+      color: #231b05;
+      background:
+        radial-gradient(circle at 35% 35%, rgba(255,255,255,.35), transparent 50%),
+        linear-gradient(135deg, var(--gold1), var(--gold2));
+    }
+
+    .container{ max-width: 1100px; margin:0 auto; padding: 0 16px; }
+    main{ padding: 18px 0 54px; }
+
+    .hero{ position:relative; padding: 22px 0 10px; }
+    .hero-grid{ display:grid; grid-template-columns: 1.15fr .85fr; gap: 18px; align-items:stretch; }
+
+    .card{
+      border-radius: var(--radius2);
+      background: var(--card);
+      border: 1px solid var(--stroke);
+      box-shadow: var(--shadow);
+      overflow:hidden;
+      position:relative;
+    }
+    .card::before{
+      content:"";
+      position:absolute;
+      inset:-2px;
+      background:
+        radial-gradient(600px 400px at 10% 10%, rgba(255,79,216,.16), transparent 60%),
+        radial-gradient(520px 420px at 90% 20%, rgba(122,75,255,.18), transparent 55%),
+        radial-gradient(500px 420px at 60% 90%, rgba(255,213,106,.12), transparent 60%);
+      z-index:0;
+    }
+    .card > *{ position:relative; z-index:1; }
+
+    .hero-left{ padding: 20px 18px 18px; }
+    .kicker{
+      display:inline-flex;
+      align-items:center;
+      gap:10px;
+      padding: 9px 12px;
+      border-radius: 999px;
+      background: rgba(255,255,255,.06);
+      border: 1px solid rgba(255,255,255,.12);
+      color: rgba(255,255,255,.86);
+      font-size: 12px;
+      letter-spacing:.3px;
+    }
+    h1{
+      margin: 14px 0 10px;
+      font-family: "Yatra One", Poppins, system-ui;
+      font-weight: 400;
+      letter-spacing: .6px;
+      font-size: clamp(32px, 4.2vw, 52px);
+      line-height: 1.05;
+    }
+    .subtitle{ font-size: 15px; color: rgba(255,255,255,.82); line-height: 1.6; max-width: 58ch; margin: 0 0 14px; }
+    .meta{ display:flex; flex-wrap:wrap; gap:10px; margin: 16px 0 18px; }
+    .pill{
+      display:inline-flex;
+      align-items:center;
+      gap:8px;
+      padding:10px 14px;
+      border-radius: 999px;
+      background: rgba(255,255,255,.06);
+      border:1px solid rgba(255,255,255,.12);
+      color: rgba(255,255,255,.88);
+      box-shadow: 0 10px 40px rgba(0,0,0,.25);
+      font-size: 13px;
+    }
+    .cta-row{ display:flex; flex-wrap:wrap; gap: 10px; margin-top: 16px; }
+
+    .hero-right{ padding: 16px; display:flex; flex-direction:column; gap:12px; }
+    .mini{
+      border-radius: var(--radius);
+      background: rgba(255,255,255,.06);
+      border: 1px solid rgba(255,255,255,.12);
+      padding: 16px;
+    }
+    .mini h3{ margin:0 0 6px; font-size: 14px; letter-spacing:.2px; }
+    .mini p{ margin:0; color: var(--muted); font-size: 13px; line-height:1.6; }
+    .grid2{ display:grid; grid-template-columns: 1fr 1fr; gap:12px; }
+
+    section{ padding: 18px 0; }
+    .section-title{ display:flex; align-items:flex-end; justify-content:space-between; gap:12px; margin: 18px 0 12px; }
+    .section-title h2{ margin:0; font-size: 22px; letter-spacing:.2px; }
+    .section-title p{ margin:0; color: var(--muted); font-size: 13px; }
+
+    .cards3{ display:grid; grid-template-columns: 1fr 1fr 1fr; gap: 12px; }
+    .info{
+      padding: 16px;
+      border-radius: var(--radius);
+      background: rgba(255,255,255,.06);
+      border: 1px solid rgba(255,255,255,.12);
+      min-height: 118px;
+    }
+    .info b{ display:block; margin-bottom: 6px; font-size: 14px; }
+    .info ul{ margin:0; padding-left: 18px; color: var(--muted); font-size: 13px; line-height:1.6; }
+    .info li{ margin: 6px 0; }
+
+    .rules{ display:grid; grid-template-columns: 1.05fr .95fr; gap: 12px; align-items:start; }
+    .list{
+      padding: 18px;
+      border-radius: var(--radius2);
+      background: rgba(255,255,255,.06);
+      border: 1px solid rgba(255,255,255,.12);
+    }
+    .list h3{ margin:0 0 10px; font-size: 16px; }
+    .list ul{ margin:0; padding-left: 18px; color: rgba(255,255,255,.78); font-size: 13.5px; line-height:1.7; }
+    .list li{ margin: 7px 0; }
+
+    .accent{
+      background:
+        radial-gradient(circle at 30% 20%, rgba(255,213,106,.18), transparent 55%),
+        radial-gradient(circle at 85% 20%, rgba(255,79,216,.16), transparent 55%),
+        radial-gradient(circle at 60% 90%, rgba(122,75,255,.16), transparent 55%),
+        rgba(255,255,255,.06);
+      border:1px solid rgba(255,255,255,.14);
+    }
+    .prizes{ display:flex; gap:10px; flex-wrap:wrap; }
+    .badge{
+      padding: 10px 12px;
+      border-radius: 999px;
+      background: rgba(255,255,255,.08);
+      border: 1px solid rgba(255,255,255,.14);
+      color: rgba(255,255,255,.88);
+      font-size: 13px;
+      display:inline-flex;
+      gap:8px;
+      align-items:center;
+    }
+    .badge-wide{
+      width: 100%;
+      justify-content: flex-start;
+      flex-wrap: wrap;
+      gap: 10px;
+      line-height: 1.35;
+    }
+    .badge-wide .sep{
+      opacity: .55;
+    }
+
+    /* Media */
+    .media{ display:grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+    .frame{
+      border-radius: var(--radius2);
+      overflow:hidden;
+      border: 1px solid rgba(255,255,255,.14);
+      background: rgba(0,0,0,.22);
+      box-shadow: var(--shadow);
+    }
+    .frame .ph{ padding: 18px; color: var(--muted); font-size: 13px; line-height: 1.7; }
+
+    .promo-video{
+      width: 100%;
+      height: var(--videoH);
+      display:block;
+      background: rgba(0,0,0,.22);
+      object-fit: cover;
+    }
+
+    /* Autoplay overlay */
+    .video-wrap{ position: relative; }
+    .video-overlay{
+      position:absolute;
+      inset:0;
+      display:none; /* enabled by JS if autoplay fails */
+      align-items:center;
+      justify-content:center;
+      flex-direction:column;
+      gap:10px;
+      width:100%;
+      height:100%;
+      border:0;
+      cursor:pointer;
+      color: rgba(255,255,255,.92);
+      font-weight:700;
+      font-size: 16px;
+      background: linear-gradient(180deg, rgba(0,0,0,.35), rgba(0,0,0,.55));
+      -webkit-tap-highlight-color: transparent;
+    }
+    .video-overlay-sub{
+      font-size: 12px;
+      font-weight: 500;
+      color: rgba(255,255,255,.72);
+    }
+
+    /* ✅ Poster fix for 1290×1935 portrait posters (2:3) */
+    .poster-wrap{
+      padding: 12px;
+      background:
+        radial-gradient(600px 420px at 20% 15%, rgba(255,79,216,.12), transparent 60%),
+        radial-gradient(560px 420px at 90% 25%, rgba(122,75,255,.14), transparent 58%),
+        rgba(0,0,0,.18);
+    }
+    .poster-img{
+      width:100%;
+      height: var(--posterH);
+      display:block;
+      object-fit: contain;           /* <-- no cropping */
+      background: rgba(0,0,0,.25);   /* letterbox area */
+      border-radius: 18px;
+      cursor: pointer;
+      border: 1px solid rgba(255,255,255,.12);
+    }
+
+    /* Registration */
+    .register{ display:grid; grid-template-columns: 1fr 1fr; gap: 12px; align-items:start; }
+    form{ display:grid; gap: 10px; }
+    label{ font-size: 12px; color: rgba(255,255,255,.78); }
+    input, select, textarea{
+      width:100%;
+      padding: 12px 12px;
+      border-radius: 14px;
+      border: 1px solid rgba(255,255,255,.16);
+      background: rgba(0,0,0,.18);
+      color: rgba(255,255,255,.92);
+      outline:none;
+    }
+    input::placeholder, textarea::placeholder{ color: rgba(255,255,255,.45); }
+    textarea{ min-height: 92px; resize: vertical; }
+    .tiny{ color: var(--muted); font-size: 12px; line-height: 1.6; }
+
+    footer{
+      padding: 24px 0 38px;
+      color: rgba(255,255,255,.65);
+      font-size: 12px;
+      border-top: 1px solid rgba(255,255,255,.10);
+      background: rgba(0,0,0,.12);
+      backdrop-filter: blur(10px);
+    }
+
+    .float-whatsapp{
+      position:fixed;
+      right: calc(16px + env(safe-area-inset-right));
+      bottom: calc(16px + env(safe-area-inset-bottom));
+      z-index:60;
+    }
+    .wa{
+      display:flex;
+      align-items:center;
+      gap:10px;
+      padding: 12px 14px;
+      border-radius: 999px;
+      text-decoration:none;
+      font-weight:700;
+      font-size: 14px;
+      color: #08140f;
+      background:
+        radial-gradient(circle at 30% 30%, rgba(255,255,255,.38), transparent 55%),
+        linear-gradient(135deg, #38f3a0, #25d366);
+      box-shadow: 0 18px 70px rgba(0,0,0,.45);
+    }
+
+    /* Responsive */
+    @media (max-width: 980px){
+      :root{ --videoH: 300px; --posterH: 380px; }
+      .hero-grid{ grid-template-columns: 1fr; }
+      .cards3{ grid-template-columns: 1fr; }
+      .rules{ grid-template-columns: 1fr; }
+      .media{ grid-template-columns: 1fr; }
+      .register{ grid-template-columns: 1fr; }
+    }
+
+    @media (max-width: 720px){
+      :root{ --videoH: 260px; --posterH: 360px; }
+
+      .nav-toggle{ display:inline-flex; }
+
+      .navlinks{
+        position: fixed;
+        top: 66px;
+        left: 12px;
+        right: 12px;
+        display: none;
+        flex-direction: column;
+        gap: 10px;
+        padding: 14px;
+        border-radius: 18px;
+        background: rgba(10,9,26,.92);
+        border: 1px solid rgba(255,255,255,.14);
+        backdrop-filter: blur(16px);
+        box-shadow: 0 22px 80px rgba(0,0,0,.55);
+      }
+      .navlinks.open{ display:flex; }
+      .navlinks a{ font-size: 14px; padding: 10px 10px; border-radius: 12px; }
+
+      .kicker{ font-size: 11.5px; }
+      .meta .pill{ font-size: 12px; padding: 9px 12px; }
+      .cta-row{ gap: 10px; }
+      .cta-row .btn{ width: 100%; justify-content:center; }
+    }
+
+    @media (max-width: 520px){
+      :root{ --videoH: 240px; --posterH: 340px; }
+      .container{ padding: 0 14px; }
+      h1{ font-size: 34px; }
+      .subtitle{ font-size: 14px; }
+      .section-title h2{ font-size: 20px; }
+      .wa{ padding: 12px 12px; font-size: 13px; }
+    }
+
+    /* ===== Payment step UI ===== */
+    .pay-card{
+      margin-top: 12px;
+      border-radius: var(--radius2);
+      border: 1px solid rgba(255,255,255,.14);
+      background: rgba(0,0,0,.10);
+      overflow:hidden;
+    }
+    .pay-head{
+      display:flex;
+      align-items:flex-end;
+      justify-content:space-between;
+      gap:10px;
+      padding: 16px 16px 14px;
+      border-bottom: 1px solid rgba(255,255,255,.10);
+      background:
+        radial-gradient(circle at 30% 20%, rgba(255,213,106,.14), transparent 55%),
+        radial-gradient(circle at 85% 20%, rgba(255,79,216,.14), transparent 55%),
+        rgba(255,255,255,.04);
+    }
+    .pay-step{
+      font-size: 12px;
+      color: rgba(255,255,255,.70);
+      letter-spacing:.2px;
+    }
+    .pay-title{
+      font-size: 18px;
+      font-weight: 700;
+      margin-top: 4px;
+    }
+    .pay-sub{
+      margin-top: 4px;
+      font-size: 12px;
+      color: rgba(255,255,255,.70);
+      line-height: 1.5;
+    }
+    .pay-amount{
+      font-size: 22px;
+      font-weight: 800;
+      letter-spacing:.3px;
+      padding: 10px 14px;
+      border-radius: 999px;
+      background: rgba(255,255,255,.08);
+      border: 1px solid rgba(255,255,255,.14);
+    }
+    
+    .pay-breakdown{
+      padding: 0 14px 14px;
+      margin-top: -6px;
+      color: var(--muted);
+      font-size: 13px;
+      line-height: 1.5;
+    }
+.pay-grid{
+      display:grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+      padding: 14px;
+    }
+    .pay-box{
+      border-radius: var(--radius);
+      background: rgba(255,255,255,.06);
+      border: 1px solid rgba(255,255,255,.12);
+      padding: 14px;
+    }
+    .pay-box-title{
+      font-weight: 700;
+      font-size: 14px;
+      margin-bottom: 6px;
+    }
+    .upi-row{
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      gap:10px;
+      padding: 10px 12px;
+      border-radius: 14px;
+      border: 1px dashed rgba(255,255,255,.22);
+      background: rgba(0,0,0,.14);
+      margin: 8px 0 12px;
+    }
+    .upi-label{ font-size: 12px; color: rgba(255,255,255,.70); }
+    .upi-id{
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing:.2px;
+      word-break: break-all;
+      color: rgba(255,255,255,.92);
+    }
+    .btn-row{ display:flex; flex-wrap:wrap; gap:10px; margin-top: 8px; }
+    .checkrow{
+      display:flex;
+      align-items:center;
+      gap:10px;
+      padding: 10px 12px;
+      border-radius: 14px;
+      border: 1px solid rgba(255,255,255,.14);
+      background: rgba(0,0,0,.12);
+      margin: 10px 0 12px;
+      cursor:pointer;
+      user-select:none;
+    }
+    .checkrow input{ width: 18px; height: 18px; }
+    .upi-qr{
+      width: min(260px, 100%);
+      display:block;
+      margin: 12px auto 0;
+      border-radius: 16px;
+      border: 1px solid rgba(255,255,255,.14);
+      background: rgba(0,0,0,.18);
+    }
+    @media (max-width: 980px){
+      .pay-grid{ grid-template-columns: 1fr; }
+    }
+
+    /* Poster modal */
+    .modal{
+      position: fixed;
+      inset: 0;
+      background: rgba(0,0,0,.72);
+      display:none;
+      align-items:center;
+      justify-content:center;
+      z-index: 80;
+      padding: 18px;
+    }
+    .modal.open{ display:flex; }
+    .modal-content{
+      width: min(980px, 100%);
+      border-radius: 18px;
+      overflow:hidden;
+      border: 1px solid rgba(255,255,255,.18);
+      background: rgba(12,10,30,.92);
+      box-shadow: 0 30px 120px rgba(0,0,0,.70);
+      position:relative;
+    }
+    .modal-close{
+      position:absolute;
+      top: 10px;
+      right: 10px;
+      width:44px;
+      height:44px;
+      border-radius: 14px;
+      border: 1px solid rgba(255,255,255,.16);
+      background: rgba(255,255,255,.08);
+      color: rgba(255,255,255,.92);
+      font-size: 18px;
+      cursor:pointer;
+    }
+    .modal img{ width:100%; height:auto; display:block; }
+  
+/* --- Compact media placement inside hero card --- */
+.hero-media{ margin: 10px 0 6px; }
+.media-compact{ padding: 10px 0 0; }
+.media-compact .section-title{ margin: 10px 0 10px; }
+.media-compact .section-title h2{ font-size: 18px; }
+.media-compact .section-title p{ font-size: 12px; }
+.media-compact .ph{ padding: 14px; }
+
+
+/* --- Branding logo + profile frame --- */
+.logo-dot{
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  overflow:hidden;
+}
+.brand-logo{
+  width:100%;
+  height:100%;
+  object-fit: cover;
+  border-radius: 12px;
+}
+.logo-dot.no-logo{
+  /* fallback to gradient dot already defined */
+}
+/* Profile photo frame inside hero card (top-right) */
+.hero-left{ position: relative; }
+.profile-frame{
+  position:absolute;
+  top: 14px;
+  right: 14px;
+  width: 92px;
+  height: 92px;
+  border-radius: 22px;
+  padding: 6px;
+  background: rgba(255,255,255,.06);
+  border: 1px solid rgba(255,255,255,.16);
+  box-shadow: 0 16px 60px rgba(0,0,0,.45);
+  backdrop-filter: blur(12px);
+}
+.profile-photo{
+  width:100%;
+  height:100%;
+  border-radius: 16px;
+  object-fit: cover;
+  display:block;
+}
+.profile-frame.no-photo{
+  /* if photo missing, hide the frame entirely */
+  display:none;
+}
+@media (max-width: 520px){
+  .profile-frame{
+    width: 74px;
+    height: 74px;
+    border-radius: 20px;
+    padding: 5px;
+  }
+  .profile-photo{ border-radius: 14px; }
+}
+
+
+/* Keep hero text clear of profile frame */
+.hero-left h1, .hero-left .subtitle, .hero-left .kicker{ padding-right: 110px; }
+@media (max-width: 520px){
+  .hero-left h1, .hero-left .subtitle, .hero-left .kicker{ padding-right: 90px; }
+}
+
+</style>
+</head>
+
+<body>
+  <div class="glitter" aria-hidden="true"></div>
+
+  <header>
+    <div class="nav">
+      <div class="brand">
+        <div class="logo-dot" aria-hidden="true"><img src="branding_logo.png" alt="Singing Sunny logo" class="brand-logo" onerror="this.style.display='none'; this.parentElement.classList.add('no-logo');" /></div>
+        <div>
+          <b>Singing Sunny</b>
+          <small>Karaoke Musical Nights</small>
+        </div>
+      </div>
+
+      <button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="navMenu">☰</button>
+      <nav class="navlinks" id="navMenu" aria-label="Primary">
+        <a href="#media">Promo</a>
+        <a href="#about">About</a>
+        <a href="#prizes">Prizes</a>
+        <a href="#rules">Rules</a>
+        <a href="#register" class="btn btn-primary" style="padding:10px 14px;">Register</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="container hero">
+
+      <div class="hero-grid">
+        <div class="card">
+          <div class="hero-left">
+            <!-- Profile photo frame (top-right) -->
+            <div class="profile-frame" aria-label="Host photo">
+              <img src="sunny_photo.jpg" alt="Sunny" class="profile-photo"
+                   onerror="this.style.display='none'; this.parentElement.classList.add('no-photo');" />
+            </div>
+
+            <div class="kicker">✨ <span><b>Singing Sunny</b> presents</span> • A vibrant, friendly stage for all singers</div>
+
+            <h1>Karaoke Musical Nights</h1>
+            <p class="subtitle">
+              A classy Bollywood-touch karaoke evening with prizes, trophies, and a whole lot of fun.
+              Come perform, cheer, and enjoy the musical vibe.
+            </p>
+<!-- Promo Video & Poster moved here (below title/subtitle) -->
+<div class="hero-media">
+<section id="media" class="media-compact">
+        <div class="section-title">
+          <h2>Promo Video & Poster</h2>
+          <p>Autoplay works only when muted (browser rule)</p>
+        </div>
+
+        <div class="media">
+          <div class="frame">
+            <div class="video-wrap">
+              <video
+                id="promoVideo"
+                class="promo-video"
+                autoplay
+                muted
+                playsinline
+                loop
+                preload="auto"
+                poster="poster.jpg"
+                controls
+              >
+                <source src="promo.mp4" type="video/mp4" />
+                Your browser does not support the video tag.
+              </video>
+
+              <button class="video-overlay" id="videoOverlay" type="button" aria-label="Play promo video">
+                ▶ Tap to Play
+                <span class="video-overlay-sub">Autoplay is blocked on some phones</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="frame">
+            <div class="poster-wrap">
+              <img class="poster-img" id="posterThumb" src="poster.jpg" alt="Karaoke Musical Nights Poster" />
+            </div>
+
+            <div class="ph" style="display:flex; align-items:center; justify-content:space-between; gap:10px; flex-wrap:wrap;">
+              <div>
+                <b>Event Poster</b><br />
+                Tap the poster to view full screen.
+              </div>
+              <div style="display:flex; gap:10px; flex-wrap:wrap;">
+                <a class="btn btn-gold" id="openPosterNewTab" href="poster.jpg" target="_blank" rel="noreferrer">Open</a>
+                <button class="btn" type="button" id="openPoster">Full screen</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+</div>
+
+
+            <div class="meta">
+              <span class="pill">📅 <b>24 Jan 2026</b> &nbsp;•&nbsp; 🕒 <b>3:30 PM onwards</b></span>
+              <span class="pill">📍 <b>NC RHYTHMM</b>, Mulund West</span>
+            </div>
+
+            <div class="meta">
+              <span class="pill">🎤 Solo & Duet &nbsp;•&nbsp; 🎶 Up to 3 songs &nbsp;•&nbsp; ⏱️ 7 min / song</span>
+              <span class="pill">🌟 Bollywood preferred (All languages allowed)</span>
+            </div>
+
+            <div class="cta-row">
+              <a class="btn btn-primary" href="#register">Register Now</a>
+              <a class="btn btn-gold" href="#media">Watch Promo</a>
+              <a class="btn" href="#contact">Call / WhatsApp: 9920893515</a>
+            </div>
+
+            <p class="tiny" style="margin-top:14px;">Confirmation is on a first-come, first-served basis after registration.</p>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="hero-right">
+            <div class="mini">
+              <h3>Participation Fee</h3>
+              <p><b>Solo:</b> ₹600 &nbsp;•&nbsp; <b>Duet:</b> ₹900</p>
+            </div>
+
+            <div class="mini accent" id="prizes">
+              <h3>Prizes & Rewards</h3>
+              <div class="prizes" style="margin-top:10px;">
+                <span class="badge badge-wide">
+                  <span>🏆 Trophies for Top Performers</span>
+                  <span class="sep">•</span>
+                  <span>🥇 1st: ₹3,000</span>
+                  <span class="sep">•</span>
+                  <span>🥈 2nd: ₹2,000</span>
+                  <span class="sep">•</span>
+                  <span>🥉 3rd: ₹1,000</span>
+                </span>
+              </div>
+              <p class="tiny" style="margin-top:10px;">Plus lots of fun, entertainment, and a supportive crowd.</p>
+            </div>
+
+            <div class="grid2">
+              <div class="mini">
+                <h3>Who can join?</h3>
+                <p>Open to all (Age <b>8+</b>). Solo & duet both welcome.</p>
+              </div>
+              <div class="mini">
+                <h3>Tracks</h3>
+                <p>Participants arrange their own karaoke tracks (as guided by organiser).</p>
+              </div>
+            </div>
+
+            <div class="mini">
+              <h3>Need quick help?</h3>
+              <p>Tap the WhatsApp button on the bottom-right to message instantly.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ✅ Promo Video & Poster at the top -->
+      
+<!-- MEDIA_SECTION_MOVED -->
+
+
+      <!-- About -->
+      <section id="about">
+        <div class="section-title">
+          <h2>What to expect</h2>
+          <p>Classy vibe • vibrant colours • Bollywood stage energy</p>
+        </div>
+        <div class="cards3">
+          <div class="info">
+            <b>🎭 Friendly & fun</b>
+            <ul>
+              <li>Not a stressful competition</li>
+              <li>Supportive audience + music lovers</li>
+              <li>Perfect for first-time performers too</li>
+            </ul>
+          </div>
+          <div class="info">
+            <b>🎤 Performance format</b>
+            <ul>
+              <li>Solo and Duet</li>
+              <li>Up to 3 songs per participant</li>
+              <li>Max 7 minutes per song</li>
+            </ul>
+          </div>
+          <div class="info">
+            <b>🌈 Song languages</b>
+            <ul>
+              <li>Any Indian language or English</li>
+              <li>Bollywood preferred</li>
+              <li>Bring your best energy!</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- Rules -->
+      <section id="rules">
+        <div class="section-title">
+          <h2>Participation Rules & Guidelines</h2>
+          <p>Simple, clear, and fair</p>
+        </div>
+
+        <div class="rules">
+          <div class="list">
+            <h3>Rules</h3>
+            <ul>
+              <li>This is a fun karaoke evening — a platform to showcase your singing talent.</li>
+              <li><b>Open to all</b> — Age criteria: <b>8+ years</b>.</li>
+              <li><b>Solo and Duet</b> performances allowed.</li>
+              <li>Each participant can perform <b>up to 3 songs</b>.</li>
+              <li><b>Performance duration:</b> max <b>7 minutes per song</b>.</li>
+              <li>Participants to arrange their own tracks (as guided by organiser).</li>
+              <li>Songs allowed in any Indian language or English (Bollywood preferred).</li>
+              <li><b>Venue:</b> NC RHYTHMM, Raja Industrial Estate, Salpa DeviPada, Mulund West, Mumbai, Maharashtra 400080.</li>
+              <li>Confirmation is on <b>first come first basis</b>. Prior registration is mandatory.</li>
+              <li><b>Judges’ decision shall be final.</b></li>
+            </ul>
+          </div>
+
+          <div class="list accent">
+            <h3>Quick FAQ</h3>
+            <ul>
+              <li><b>Time:</b> 3:30 PM onwards</li>
+              <li><b>Fees:</b> Solo ₹600 / song • Duet ₹900 / song</li>
+              <li><b>Venue:</b> NC RHYTHMM, Raja Industrial Estate,<br>Salpa DeviPada, Mulund West,<br>Mumbai, Maharashtra 400080</li>
+              <li><b>Tracks:</b> Bring your karaoke tracks (organiser will guide)</li>
+              <li><b>Prizes:</b> Trophies + ₹3000/₹2000/₹1000 for top 3</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- Register -->
+      <section id="register">
+        <div class="section-title">
+          <h2>Register</h2>
+          <p>Quick WhatsApp registration (payment required)</p>
+        </div>
+
+        <div class="register">
+          <div class="list accent">
+            <h3>Quick WhatsApp Registration</h3>
+            <p class="tiny" style="margin:0 0 10px;">
+              Step 1: Fill your details • Step 2: Pay the fee • Step 3: Send the registration message on WhatsApp.
+            </p>
+
+            <!-- STEP 1: DETAILS -->
+            <div id="stepForm">
+              <form id="waForm">
+                <div>
+                  <label for="name">Your Name</label>
+                  <input id="name" name="name" placeholder="e.g., Rahul / Priya" required />
+                </div>
+
+                <div class="grid2">
+                  <div>
+                    <label for="mode">Performance</label>
+                    <select id="mode" name="mode" required>
+                      <option value="Solo">Solo (₹600 / song)</option>
+                      <option value="Duet">Duet (₹900 / song)</option>
+                    </select>
+                  </div>
+                  <div>
+                    <label for="songs">Number of Songs</label>
+                    <select id="songs" name="songs" required>
+                      <option value="1">1</option>
+                      <option value="2">2</option>
+                      <option value="3">3</option>
+                    </select>
+                  </div>
+                </div>
+
+                <div id="duetWrap" style="display:none;">
+                  <label for="partner">Duet Partner Name</label>
+                  <input id="partner" name="partner" placeholder="e.g., Amit" />
+                </div>
+
+                <div>
+                  <label for="notes">Song List / Language (optional)</label>
+                  <textarea id="notes" name="notes" placeholder="e.g., Bollywood Hindi • Song 1: … • Song 2: …"></textarea>
+                </div>
+
+                <button type="submit" class="btn btn-gold">Proceed to Payment</button>
+                <p class="tiny" style="margin:10px 0 0;">
+                  We’ll open a payment screen next. After payment, you’ll get a confirmation pop-up and a WhatsApp message draft.
+                </p>
+              </form>
+            </div>
+
+            <!-- STEP 2: PAYMENT -->
+            <div id="stepPayment" style="display:none;">
+              <div class="pay-card">
+                <div class="pay-head">
+                  <div>
+                    <div class="pay-step">Step 2 of 2</div>
+                    <div class="pay-title">Payment</div>
+                    <div class="pay-sub">Pay the participation fee, then continue to WhatsApp.</div>
+                  </div>
+                  <div class="pay-amount" id="payAmount">₹0</div>
+                </div>
+                <div class="pay-breakdown" id="payBreakdown"></div>
+
+                <div class="pay-grid">
+                  <div class="pay-box">
+                    <div class="pay-box-title">UPI / QR Payment</div>
+                    <div class="tiny" style="margin:6px 0 10px;">
+                      Scan the QR (recommended) or pay manually using the GPAY number shown.
+                    </div>
+
+                    <div class="upi-row">
+                      <div class="upi-label">GPAY :</div>
+                      <div class="upi-id" id="upiIdText">9920893515</div>
+                    </div>
+
+                    <div class="btn-row">
+                      <button class="btn" type="button" id="backToFormBtn">Back</button>
+                    </div>
+
+                    <div style="margin-top:12px; text-align:center;">
+                      <img class="upi-qr" src="upi_qr.jpeg" alt="UPI QR code for payment" loading="lazy"
+                           onerror="this.style.display='none'; document.getElementById('qrCaption').style.display='none';" />
+                      <div id="qrCaption" class="tiny" style="margin-top:8px; color: rgba(255,255,255,.70);">
+                        Scan to pay with any UPI app
+                      </div>
+                    </div>
+</div>
+
+                  <div class="pay-box">
+                    <div class="pay-box-title">Payment confirmation</div>
+
+
+                    <label class="checkrow">
+                      <input type="checkbox" id="paidCheck" />
+                      <span>I confirm I have completed the payment</span>
+                    </label>
+
+                    <button class="btn btn-gold" type="button" id="continueBtn" disabled>Continue</button>
+                    <p class="tiny" style="margin:10px 0 0;">
+                      Next: you’ll see a confirmation pop-up. Tap <b>Send on WhatsApp</b> to send your registration.<br/>Also attach the payment screen shot.
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- Contact -->
+      <section id="contact">
+        <div class="section-title">
+          <h2>Contact</h2>
+          <p>Quick support & registration help</p>
+        </div>
+
+        <div class="cards3">
+          <div class="info">
+            <b>📞 Call / WhatsApp</b>
+            <ul>
+              <li><b>9920893515</b></li>
+              <li>Registration queries</li>
+              <li>Track guidance & timing</li>
+            </ul>
+          </div>
+
+          <div class="info">
+            <b>📍 Location</b>
+            <ul>
+              <li><b>NC RHYTHMM</b></li>
+              <li>Raja Industrial Estate, Salpa DeviPada</li>
+              <li>Mulund West, Mumbai, Maharashtra 400080</li>
+            </ul>
+          </div>
+
+          <div class="info">
+            <b>🕒 Event Time</b>
+            <ul>
+              <li>3:30 PM onwards</li>
+              <li>24 January 2026</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <div class="float-whatsapp">
+    <a class="wa" id="waQuick" href="#" aria-label="WhatsApp">🟢 WhatsApp</a>
+  </div>
+
+  <!-- Confirmation modal (after payment) -->
+  <div class="modal" id="confirmModal" aria-hidden="true">
+    <div class="modal-content" role="dialog" aria-modal="true" aria-label="Registration confirmation">
+      <button class="modal-close" type="button" id="closeConfirm" aria-label="Close">✕</button>
+      <div style="padding:18px 18px 16px;">
+        <div style="font-size:18px; font-weight:800; margin-bottom:6px;">✅ Almost done!</div>
+        <div class="tiny" style="margin-bottom:12px;">
+          Your payment step is noted. Tap <b>Send on WhatsApp</b> to send your registration message (a draft will open).
+        </div>
+
+        <div id="confirmSummary" style="border-radius:16px; padding:12px; border:1px solid rgba(255,255,255,.14); background: rgba(0,0,0,.14);">
+          <!-- filled by JS -->
+        </div>
+
+        <div style="display:flex; gap:10px; flex-wrap:wrap; margin-top:14px;">
+          <button class="btn btn-gold" type="button" id="sendWhatsAppBtn">Send on WhatsApp</button>
+          <button class="btn" type="button" id="editDetailsBtn">Edit details</button>
+        </div>
+
+        <p class="tiny" style="margin:12px 0 0; color: rgba(255,255,255,.65);">
+          Note: Autoplay may be blocked on some phones. Payment verification may take a few minutes.
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Poster modal -->
+  <div class="modal" id="posterModal" aria-hidden="true">
+    <div class="modal-content" role="dialog" aria-modal="true" aria-label="Poster preview">
+      <button class="modal-close" type="button" id="closePoster" aria-label="Close">✕</button>
+      <img id="posterModalImg" src="poster.jpg" alt="Karaoke Musical Nights Poster Full" />
+    </div>
+  </div>
+
+  <footer>
+    <div class="container" style="display:flex; flex-wrap:wrap; gap:12px; align-items:center; justify-content:space-between;">
+      <div>© <span id="year"></span> Singing Sunny • Karaoke Musical Nights</div>
+      <div class="tiny">Note: Confirmation subject to available slots. Judges’ decision is final.</div>
+    </div>
+  </footer>
+
+  <script>
+    // ✅ If your poster file is NOT poster.jpg (example: poster.png), change it here:
+    const posterFile = "poster.jpg";
+    const PHONE = "9920893515"; // India
+
+    const qs = (s) => document.querySelector(s);
+    const enc = (s) => encodeURIComponent(s);
+
+    // Update poster links/targets in one place
+    const posterThumb = qs('#posterThumb');
+    const posterModalImg = qs('#posterModalImg');
+    const openPosterNewTab = qs('#openPosterNewTab');
+    if (posterThumb) posterThumb.src = posterFile;
+    if (posterModalImg) posterModalImg.src = posterFile;
+    if (openPosterNewTab) openPosterNewTab.href = posterFile;
+
+    // Smooth scroll for anchor clicks
+    document.addEventListener("click", (e) => {
+      const a = e.target.closest('a[href^="#"]');
+      if (!a) return;
+      const id = a.getAttribute("href");
+      if (!id || id === "#") return;
+      const el = document.querySelector(id);
+      if (!el) return;
+      e.preventDefault();
+      el.scrollIntoView({ behavior: "smooth", block: "start" });
+    });
+
+    // Year
+    qs("#year").textContent = new Date().getFullYear();
+
+    // WhatsApp helper
+    function waLink(message){
+      return `https://wa.me/91${PHONE}?text=${enc(message)}`;
+    }
+
+    // Floating WhatsApp default message
+    qs("#waQuick").href = waLink(
+      "Hi Sunny, I want to register for Karaoke Musical Nights (24 Jan 2026). My name is ___. I want Solo/Duet. I will perform __ songs."
+    );
+
+    // Duet field toggle
+    const mode = qs("#mode");
+    const duetWrap = qs("#duetWrap");
+    const partner = qs("#partner");
+    function toggleDuet(){
+      const isDuet = mode.value === "Duet";
+      duetWrap.style.display = isDuet ? "block" : "none";
+      if (!isDuet) partner.value = "";
+    }
+    mode.addEventListener("change", toggleDuet);
+    toggleDuet();
+
+    // WhatsApp registration form
+        // ===== Registration stepper: Details -> Payment -> Confirmation -> WhatsApp =====
+    const FEES = { Solo: 600, Duet: 900 };
+    const UPI_ID = "9920893515";        // <-- replace with your UPI ID (e.g., name@bank)
+    const PAYEE_NAME = "Singing Sunny";              // shown in UPI apps
+    const PAYMENT_NOTE_PREFIX = "Karaoke 24Jan2026";  // change if you want
+
+    const stepForm = document.getElementById("stepForm");
+    const stepPayment = document.getElementById("stepPayment");
+
+    const payAmountEl = document.getElementById("payAmount");
+    const payBreakdownEl = document.getElementById("payBreakdown");
+    const upiIdText = document.getElementById("upiIdText");
+    const upiPayBtn = document.getElementById("upiPayBtn");
+    const backToFormBtn = document.getElementById("backToFormBtn");
+
+    const paidCheck = document.getElementById("paidCheck");
+    const continueBtn = document.getElementById("continueBtn");
+    const utrInput = document.getElementById("utr");
+
+    const upiQrImg = document.getElementById("upiQrImg");
+    upiQrImg?.addEventListener("error", () => { upiQrImg.style.display = "none"; });
+
+    const confirmModal = document.getElementById("confirmModal");
+    const closeConfirm = document.getElementById("closeConfirm");
+    const sendWhatsAppBtn = document.getElementById("sendWhatsAppBtn");
+    const editDetailsBtn = document.getElementById("editDetailsBtn");
+    const confirmSummary = document.getElementById("confirmSummary");
+
+    // Holds the latest registration details for the payment/confirmation steps
+    let regData = null;
+
+    function show(el){ if (el) el.style.display = ""; }
+    function hide(el){ if (el) el.style.display = "none"; }
+
+    function openConfirmModal(){
+      confirmModal.classList.add("open");
+      confirmModal.setAttribute("aria-hidden", "false");
+    }
+    function closeConfirmModal(){
+      confirmModal.classList.remove("open");
+      confirmModal.setAttribute("aria-hidden", "true");
+    }
+
+        function getRegistrationData(){
+      const name = qs("#name").value.trim();
+      const perf = qs("#mode").value;
+      const songs = parseInt(qs("#songs").value, 10) || 1;
+      const partnerName = qs("#partner")?.value.trim();
+      const notes = qs("#notes").value.trim();
+
+      // Fee is PER SONG as per your requirement
+      const rate = FEES[perf] || 0;
+      const amount = rate * songs;
+
+      return { name, perf, songs, partnerName, notes, rate, amount };
+    }
+
+    function validateStep1(d){
+      if (!d.name) return false;
+      if (!d.perf) return false;
+      if (!d.songs) return false;
+      return true;
+    }
+
+    function buildUpiLink(amount, name){
+      // UPI deep link (works best on mobile)
+      const note = `${PAYMENT_NOTE_PREFIX} - ${name}`;
+      const params = new URLSearchParams({
+        pa: UPI_ID,
+        pn: PAYEE_NAME,
+        am: String(amount),
+        cu: "INR",
+        tn: note
+      });
+      return `upi://pay?${params.toString()}`;
+    }
+
+    function goToPayment(d){
+      regData = d;
+
+      // Update UI
+      payAmountEl.textContent = `₹${d.amount.toLocaleString("en-IN")}`;
+      if (payBreakdownEl){
+        const sLabel = d.songs === 1 ? "song" : "songs";
+        payBreakdownEl.textContent = `₹${d.rate.toLocaleString("en-IN")} × ${d.songs} ${sLabel} = ₹${d.amount.toLocaleString("en-IN")}`;
+      }
+      upiIdText.textContent = UPI_ID;
+
+      paidCheck.checked = false;
+      continueBtn.disabled = true;
+      if (utrInput) utrInput.value = "";
+
+      hide(stepForm);
+      show(stepPayment);
+
+      // Scroll nicely into the payment card on mobile
+      stepPayment.scrollIntoView({ behavior: "smooth", block: "start" });
+    }
+
+    function goBackToForm(){
+      show(stepForm);
+      hide(stepPayment);
+      stepForm.scrollIntoView({ behavior: "smooth", block: "start" });
+    }
+
+        function buildWhatsAppMessage(d){
+      const rateText = d.rate ? `₹${d.rate} per song` : "";
+      const utr = utrInput ? utrInput.value.trim() : "";
+
+      let msg =
+        `Hi Sunny, I want to register for Karaoke Musical Nights (24 Jan 2026).
+` +
+        `Name: ${d.name}
+` +
+        `Performance: ${d.perf} (${rateText})
+` +
+        `No. of songs: ${d.songs} (max 7 min each)
+`;
+
+      if (d.perf === "Duet" && d.partnerName) msg += `Duet partner: ${d.partnerName}
+`;
+      if (d.notes) msg += `Song list / language: ${d.notes}
+`;
+
+      msg += `Total fee: ₹${d.amount}
+`;
+      msg += `Payment: ₹${d.amount} completed
+`;
+      if (utr) msg += `UPI Ref/UTR: ${utr}
+`;
+
+      msg += `Venue: NC RHYTHMM, Raja Industrial Estate, Salpa DeviPada, Mulund West, Mumbai, Maharashtra 400080
+`;
+      msg += `Time: 3:30 PM onwards`;
+
+      return msg;
+    }
+
+        function updateConfirmSummary(d){
+      const utr = utrInput ? utrInput.value.trim() : "";
+
+      const rateLine = d.rate ? `<div style="display:flex; justify-content:space-between; gap:10px;"><b>Rate</b><span>₹${d.rate} per song</span></div>` : "";
+      const lines = [
+        `<div style="display:flex; justify-content:space-between; gap:10px;"><b>Name</b><span>${d.name}</span></div>`,
+        `<div style="display:flex; justify-content:space-between; gap:10px;"><b>Performance</b><span>${d.perf}</span></div>`,
+        rateLine,
+        `<div style="display:flex; justify-content:space-between; gap:10px;"><b>No. of songs</b><span>${d.songs}</span></div>`,
+        `<div style="display:flex; justify-content:space-between; gap:10px;"><b>Total</b><span>₹${d.amount}</span></div>`
+      ].filter(Boolean);
+
+      if (d.perf === "Duet" && d.partnerName) lines.push(`<div style="display:flex; justify-content:space-between; gap:10px;"><b>Duet partner</b><span>${d.partnerName}</span></div>`);
+      if (utr) lines.push(`<div style="display:flex; justify-content:space-between; gap:10px;"><b>UPI Ref/UTR</b><span>${utr}</span></div>`);
+      if (d.notes) lines.push(`<div style="margin-top:8px;"><b>Song list / language</b><div style="margin-top:6px; color:rgba(255,255,255,.75); white-space:pre-wrap;">${d.notes}</div></div>`);
+
+      confirmSummary.innerHTML = lines.join('<div style="height:8px;"></div>');
+    }
+
+    // Step 1 submit -> Payment page
+    qs("#waForm").addEventListener("submit", (e) => {
+      e.preventDefault();
+      const d = getRegistrationData();
+      if (!validateStep1(d)){
+        alert("Please fill your name, performance type, and number of songs.");
+        return;
+      }
+      goToPayment(d);
+    });
+
+    // Payment actions
+    upiPayBtn?.addEventListener("click", () => {
+      if (UPI_ID === "REPLACE_WITH_YOUR_UPI_ID"){
+        alert("Set your UPI ID in the code first (search for UPI_ID and replace it).");
+        return;
+      }
+      if (!regData) return;
+      const link = buildUpiLink(regData.amount, regData.name || "Participant");
+      // Try opening the UPI deep link
+      window.location.href = link;
+    });
+
+    backToFormBtn?.addEventListener("click", goBackToForm);
+
+    paidCheck?.addEventListener("change", () => {
+      continueBtn.disabled = !paidCheck.checked;
+    });
+
+    continueBtn?.addEventListener("click", () => {
+      if (!regData) return;
+      if (!paidCheck.checked) return;
+
+      updateConfirmSummary(regData);
+      openConfirmModal();
+    });
+
+    // Confirmation modal controls
+    closeConfirm?.addEventListener("click", closeConfirmModal);
+    confirmModal?.addEventListener("click", (e) => { if (e.target === confirmModal) closeConfirmModal(); });
+
+    editDetailsBtn?.addEventListener("click", () => {
+      closeConfirmModal();
+      goBackToForm();
+    });
+
+    sendWhatsAppBtn?.addEventListener("click", () => {
+      if (!regData) return;
+      const msg = buildWhatsAppMessage(regData);
+      window.open(waLink(msg), "_blank");
+      closeConfirmModal();
+    });
+
+    // Autoplay: best-effort + overlay fallback
+    async function tryPlayPromo(){
+      const v = document.getElementById('promoVideo');
+      const overlay = document.getElementById('videoOverlay');
+      if (!v) return;
+
+      v.muted = true;
+      v.setAttribute('muted','');
+      v.setAttribute('playsinline','');
+
+      try{
+        const p = v.play();
+        if (p && typeof p.then === 'function') await p;
+        if (overlay) overlay.style.display = 'none';
+      }catch(e){
+        if (overlay) overlay.style.display = 'flex';
+      }
+    }
+
+    window.addEventListener('load', () => {
+      tryPlayPromo();
+    });
+
+    document.addEventListener('visibilitychange', () => {
+      if (!document.hidden) tryPlayPromo();
+    });
+
+    function oneTimeUserGesture(){
+      tryPlayPromo();
+      window.removeEventListener('touchstart', oneTimeUserGesture);
+      window.removeEventListener('click', oneTimeUserGesture);
+    }
+    window.addEventListener('touchstart', oneTimeUserGesture, { passive: true });
+    window.addEventListener('click', oneTimeUserGesture);
+
+    document.getElementById('videoOverlay')?.addEventListener('click', async () => {
+      const v = document.getElementById('promoVideo');
+      const overlay = document.getElementById('videoOverlay');
+      if (!v) return;
+      try{
+        await v.play();
+        if (overlay) overlay.style.display = 'none';
+      }catch(e){
+        // user can use native controls if still blocked
+      }
+    });
+
+    // Mobile menu toggle
+    const navToggle = document.querySelector('.nav-toggle');
+    const navMenu = document.querySelector('#navMenu');
+    function closeMenu(){
+      if (!navMenu || !navToggle) return;
+      navMenu.classList.remove('open');
+      navToggle.setAttribute('aria-expanded', 'false');
+    }
+    navToggle?.addEventListener('click', () => {
+      const isOpen = navMenu.classList.toggle('open');
+      navToggle.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+    });
+    navMenu?.addEventListener('click', (e) => {
+      const a = e.target.closest('a');
+      if (a) closeMenu();
+    });
+    document.addEventListener('click', (e) => {
+      if (!navMenu || !navToggle) return;
+      if (navMenu.classList.contains('open')){
+        const inside = navMenu.contains(e.target) || navToggle.contains(e.target);
+        if (!inside) closeMenu();
+      }
+    });
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') closeMenu();
+    });
+
+    // Poster modal
+    const posterModal = qs('#posterModal');
+    const openPosterBtn = qs('#openPoster');
+    const closePosterBtn = qs('#closePoster');
+
+    function openPoster(){
+      posterModal.classList.add('open');
+      posterModal.setAttribute('aria-hidden', 'false');
+    }
+    function closePoster(){
+      posterModal.classList.remove('open');
+      posterModal.setAttribute('aria-hidden', 'true');
+    }
+
+    posterThumb?.addEventListener('click', openPoster);
+    openPosterBtn?.addEventListener('click', openPoster);
+    closePosterBtn?.addEventListener('click', closePoster);
+    posterModal?.addEventListener('click', (e) => {
+      if (e.target === posterModal) closePoster();
+    });
+  </script>
+</body>
+</html>
